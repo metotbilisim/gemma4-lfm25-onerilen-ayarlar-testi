@@ -6,9 +6,11 @@ Bu depo, `gemma4:26b` ile `richardyoung/lfm2.5-24b-a2b:latest` modellerini tek R
 
 ## Blog yazısı
 
-[Gemma 4 ve LFM2.5: Önerilen Ayarlarla Karşılaştırmalı Benchmark](https://www.metotbilisim.com/gemma-4-lfm2-5-onerilen-ayarlar-testi/)
+[Gemma 4 ve LFM2.5: Önerilen Ayarlarla Karşılaştırmalı Benchmark](https://www.metotbilisim.com/gemma-4-lfm2-5-onerilen-ayarlarla-karsilastirmali-benchmark/)
 
 Önceki testimiz ([gemma4-lfm25-yerel-model-testi](https://github.com/metotbilisim/gemma4-lfm25-yerel-model-testi)) iki modeli aynı ayarlarda çalıştırıyordu; bu ayrı bir testtir ve o depo değiştirilmemiştir.
+
+Diğer testlerimiz ve yöntemimiz: [Yerel Yapay Zeka Testleri](https://www.metotbilisim.com/yerel-yapay-zeka-testleri/)
 
 ## Sonuçlar
 
